@@ -1,1 +1,0 @@
-![footer](https://www.baamboostudio.com/wp-content/uploads/2015/05/Footer2.jpg)
